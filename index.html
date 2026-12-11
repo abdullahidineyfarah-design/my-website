@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -5,14 +6,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ibrahim Shop | Electronics</title>
 <meta name="description" content="Ibrahim Shop sells phones, TVs, computers and home appliances. Call or send an enquiry on WhatsApp.">
+
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
 <header>
   <div class="wrap bar">
     <a class="logo" href="#top">Ibrahim Shop</a>
+
     <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+
     <nav id="nav">
       <ul>
         <li><a href="#services">Products</a></li>
@@ -25,76 +32,174 @@
 </header>
 
 <main id="top">
+
+  <!-- HERO SECTION WITH IMAGE -->
   <div class="hero">
     <div class="wrap">
+
       <div>
         <h1>Electronics for your home and work</h1>
-        <p>Phones, TVs, computers and appliances. Ask us what is in stock and what it costs.</p>
+
+        <p>
+          Phones, TVs, computers and appliances.
+          Ask us what is in stock and what it costs.
+        </p>
+
+        <img
+          <img src="images.jpeg" alt="ipas">
+         
       </div>
+
       <div class="picker">
         <h2>What are you looking for?</h2>
+
         <button data-service="Phones and accessories">Phones and accessories</button>
         <button data-service="TVs and audio">TVs and audio</button>
         <button data-service="Computers">Computers</button>
         <button data-service="Home appliances">Home appliances</button>
       </div>
+
     </div>
   </div>
 
+  <!-- PRODUCTS SECTION WITH SECOND IMAGE -->
   <section id="services">
     <div class="wrap">
+
       <h2>Our electronics</h2>
-      <div class="service"><h3>Phones and accessories</h3><p>Smartphones, chargers, earphones, power banks and covers.</p></div>
-      <div class="service"><h3>TVs and audio</h3><p>Televisions, speakers, sound systems and radios.</p></div>
-      <div class="service"><h3>Computers</h3><p>Laptops, desktops, keyboards, mice and storage.</p></div>
-      <div class="service"><h3>Home appliances</h3><p>Fridges, microwaves, blenders, irons and fans.</p></div>
+
+      <img
+       <img src="download (16).jpeg" alt="laptop hp">
+      
+
+      <div class="service">
+        <h3>Phones and accessories</h3>
+        <p>Smartphones, chargers, earphones, power banks and covers.</p>
+      </div>
+
+      <div class="service">
+        <h3>TVs and audio</h3>
+        <p>Televisions, speakers, sound systems and radios.</p>
+      </div>
+
+      <div class="service">
+        <h3>Computers</h3>
+        <p>Laptops, desktops, keyboards, mice and storage.</p>
+      </div>
+
+      <div class="service">
+        <h3>Home appliances</h3>
+        <p>Fridges, microwaves, blenders, irons and fans.</p>
+      </div>
+
     </div>
   </section>
 
+  <!-- HOW IT WORKS -->
   <section id="process" class="process">
     <div class="wrap">
+
       <h2>How it works</h2>
+
       <ol>
-        <li><h3>Choose a product</h3><p>Pick a category and tell us what you need.</p></li>
-        <li><h3>Send it on WhatsApp</h3><p>We reply with what is available and the price.</p></li>
-        <li><h3>Get your item</h3><p>Agree with us on payment and collection or delivery.</p></li>
+        <li>
+          <h3>Choose a product</h3>
+          <p>Pick a category and tell us what you need.</p>
+        </li>
+
+        <li>
+          <h3>Send it on WhatsApp</h3>
+          <p>We reply with what is available and the price.</p>
+        </li>
+
+        <li>
+          <h3>Get your item</h3>
+          <p>Agree with us on payment and collection or delivery.</p>
+        </li>
       </ol>
+
     </div>
   </section>
 
+  <!-- ABOUT -->
   <section id="about" class="about">
     <div class="wrap">
+
       <h2>About Ibrahim Shop</h2>
+
       <div>
         <p>Ibrahim Shop is your place for everyday electronics.</p>
-        <p>Not sure which item suits you? Call or message us and we will help you choose.</p>
+
+        <p>
+          Not sure which item suits you?
+          Call or message us and we will help you choose.
+        </p>
       </div>
+
     </div>
   </section>
 
+  <!-- CONTACT -->
   <section id="contact">
     <div class="wrap">
+
       <h2>Ask about a product</h2>
+
       <form id="quote">
-        <label>Your name<input name="name" required autocomplete="name"></label>
-        <label>Phone number<input name="phone" type="tel" required autocomplete="tel"></label>
-        <label class="full">Product type<select name="service"><option>Phones and accessories</option><option>TVs and audio</option><option>Computers</option><option>Home appliances</option></select></label>
-        <label class="full">What do you need?<textarea name="details" rows="4" required></textarea></label>
+
+        <label>
+          Your name
+          <input name="name" required autocomplete="name">
+        </label>
+
+        <label>
+          Phone number
+          <input name="phone" type="tel" required autocomplete="tel">
+        </label>
+
+        <label class="full">
+          Product type
+          <select name="service">
+            <option>Phones and accessories</option>
+            <option>TVs and audio</option>
+            <option>Computers</option>
+            <option>Home appliances</option>
+          </select>
+        </label>
+
+        <label class="full">
+          What do you need?
+          <textarea name="details" rows="4" required></textarea>
+        </label>
+
         <button class="send">Send on WhatsApp</button>
+
         <p id="status" class="full" role="status"></p>
+
       </form>
+
     </div>
   </section>
+
 </main>
 
 <footer>
   <div class="wrap">
+
     <p class="logo">Ibrahim Shop</p>
-    <p>Phone: <a href="tel:+254708319109">+254708319109</a></p>
-    <p>Email: <a href="mailto:zakipoiyare@gmail.com">zakipoiyare@gmail.com</a></p>
+
+    <p>Phone:
+      <a href="tel:+254708319109">+254708319109</a>
+    </p>
+
+    <p>Email:
+      <a href="mailto:zakipoiyare@gmail.com">zakipoiyare@gmail.com</a>
+    </p>
+
   </div>
 </footer>
 
 <script src="script.js"></script>
+
 </body>
 </html>
